@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">TP 12 — Sensors</string>
+    <string name="title_sensor_list">Available Sensors</string>
+    <string name="title_sensor_detail">Sensor Details</string>
+    <string name="title_bonus">Bonus — Compass &amp; Level</string>
+    <string name="search_hint">Search sensor by name or type…</string>
+    <string name="temp_not_available">Ambient temperature sensor not available on this device.</string>
+    <string name="temp_available_format">Ambient Temperature: %.1f °C</string>
+    <string name="shake_detected">Device Shaken!</string>
+    <string name="power_unit">%1$.3f mA</string>
+</resources>
